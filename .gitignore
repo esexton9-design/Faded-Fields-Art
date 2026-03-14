@@ -27,6 +27,8 @@ build/
 
 # Secrets / keys
 *.env
+keys/
+*.json
 *.key
 *.pem
 
